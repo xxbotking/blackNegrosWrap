@@ -1,0 +1,615 @@
+{
+  "groupName": "The Black Negros",
+  "generatedAt": "2026-12-26T22:57:06",
+  "dateRange": {
+    "start": "2026-01-01",
+    "end": "2026-12-26",
+    "totalDays": 360,
+    "activeDays": 336
+  },
+  "overview": {
+    "totalMessages": 52978,
+    "totalWords": 151601,
+    "totalMedia": 16310,
+    "totalDeleted": 124,
+    "memberCount": 8,
+    "avgMessagesPerDay": 147.2,
+    "avgMessagesPerActiveDay": 157.7
+  },
+  "streak": {
+    "longest": 190,
+    "start": "2026-01-01",
+    "end": "2026-07-09"
+  },
+  "busiestDay": {
+    "date": "2026-05-08",
+    "messages": 757,
+    "topSender": "aj"
+  },
+  "mediaBreakdown": {
+    "other": 16310
+  },
+  "leaderboard": [
+    {
+      "name": "DAO of Meat Riding",
+      "messages": 17142,
+      "share": 32.4,
+      "words": 42935,
+      "avgWords": 3.8,
+      "media": 5939,
+      "stickers": 0,
+      "deleted": 36,
+      "nightOwl": 470,
+      "earlyBird": 773,
+      "starters": 149,
+      "emojiCount": 1023,
+      "topEmoji": "😂",
+      "peakHour": 21
+    },
+    {
+      "name": "aj",
+      "messages": 15201,
+      "share": 28.7,
+      "words": 47335,
+      "avgWords": 4.3,
+      "media": 4106,
+      "stickers": 0,
+      "deleted": 15,
+      "nightOwl": 368,
+      "earlyBird": 607,
+      "starters": 43,
+      "emojiCount": 3657,
+      "topEmoji": "🤣",
+      "peakHour": 19
+    },
+    {
+      "name": "L🏳️‍🌈",
+      "messages": 7502,
+      "share": 14.2,
+      "words": 23306,
+      "avgWords": 4.3,
+      "media": 2092,
+      "stickers": 0,
+      "deleted": 18,
+      "nightOwl": 285,
+      "earlyBird": 236,
+      "starters": 57,
+      "emojiCount": 682,
+      "topEmoji": "😂",
+      "peakHour": 22
+    },
+    {
+      "name": "Michael",
+      "messages": 5070,
+      "share": 9.6,
+      "words": 13478,
+      "avgWords": 4.1,
+      "media": 1731,
+      "stickers": 0,
+      "deleted": 13,
+      "nightOwl": 236,
+      "earlyBird": 170,
+      "starters": 49,
+      "emojiCount": 279,
+      "topEmoji": "😂",
+      "peakHour": 21
+    },
+    {
+      "name": "N4N4 NK3T14👾",
+      "messages": 4400,
+      "share": 8.3,
+      "words": 15040,
+      "avgWords": 4.4,
+      "media": 946,
+      "stickers": 0,
+      "deleted": 11,
+      "nightOwl": 103,
+      "earlyBird": 177,
+      "starters": 23,
+      "emojiCount": 1509,
+      "topEmoji": "😂",
+      "peakHour": 19
+    },
+    {
+      "name": "Ohms",
+      "messages": 3624,
+      "share": 6.8,
+      "words": 8294,
+      "avgWords": 4.0,
+      "media": 1496,
+      "stickers": 0,
+      "deleted": 31,
+      "nightOwl": 57,
+      "earlyBird": 124,
+      "starters": 40,
+      "emojiCount": 1709,
+      "topEmoji": "😂",
+      "peakHour": 21
+    },
+    {
+      "name": "Meta AI",
+      "messages": 37,
+      "share": 0.1,
+      "words": 1173,
+      "avgWords": 31.7,
+      "media": 0,
+      "stickers": 0,
+      "deleted": 0,
+      "nightOwl": 3,
+      "earlyBird": 0,
+      "starters": 0,
+      "emojiCount": 71,
+      "topEmoji": "😊",
+      "peakHour": 12
+    },
+    {
+      "name": "Unknown",
+      "messages": 2,
+      "share": 0.0,
+      "words": 40,
+      "avgWords": 20.0,
+      "media": 0,
+      "stickers": 0,
+      "deleted": 0,
+      "nightOwl": 0,
+      "earlyBird": 0,
+      "starters": 0,
+      "emojiCount": 0,
+      "topEmoji": null,
+      "peakHour": 10
+    }
+  ],
+  "awards": [
+    {
+      "title": "The Yap Champion",
+      "emoji": "🏆",
+      "winner": "DAO of Meat Riding",
+      "stat": "17,142 messages (32.4% of the whole group)"
+    },
+    {
+      "title": "The Novelist",
+      "emoji": "📖",
+      "winner": "Meta AI",
+      "stat": "31.7 words per message on average"
+    },
+    {
+      "title": "Certified Night Owl",
+      "emoji": "🦉",
+      "winner": "DAO of Meat Riding",
+      "stat": "470 messages sent between midnight & 5 AM"
+    },
+    {
+      "title": "The Media Plug",
+      "emoji": "🎬",
+      "winner": "DAO of Meat Riding",
+      "stat": "5,939 photos, videos & stickers dropped"
+    },
+    {
+      "title": "Conversation Reviver",
+      "emoji": "⚡",
+      "winner": "DAO of Meat Riding",
+      "stat": "Revived dead chat 149 times after 6+ hrs of silence"
+    },
+    {
+      "title": "Fastest Delete Finger",
+      "emoji": "🗑️",
+      "winner": "DAO of Meat Riding",
+      "stat": "36 deleted messages (what were you hiding?)"
+    },
+    {
+      "title": "Emoji Merchant",
+      "emoji": "🤣",
+      "winner": "aj",
+      "stat": "3,657 emojis sent (fav: 🤣)"
+    },
+    {
+      "title": "The Ghost / Lurker",
+      "emoji": "👻",
+      "winner": "Unknown",
+      "stat": "Only 2 messages—watching from the shadows"
+    }
+  ],
+  "timeline": {
+    "byMonth": [
+      {
+        "month": "2026-01",
+        "count": 6784
+      },
+      {
+        "month": "2026-02",
+        "count": 3794
+      },
+      {
+        "month": "2026-03",
+        "count": 5758
+      },
+      {
+        "month": "2026-04",
+        "count": 7019
+      },
+      {
+        "month": "2026-05",
+        "count": 10667
+      },
+      {
+        "month": "2026-06",
+        "count": 3674
+      },
+      {
+        "month": "2026-07",
+        "count": 2276
+      },
+      {
+        "month": "2026-08",
+        "count": 1375
+      },
+      {
+        "month": "2026-09",
+        "count": 4393
+      },
+      {
+        "month": "2026-10",
+        "count": 3816
+      },
+      {
+        "month": "2026-11",
+        "count": 1983
+      },
+      {
+        "month": "2026-12",
+        "count": 1439
+      }
+    ],
+    "byDayOfWeek": [
+      {
+        "day": "Mon",
+        "count": 6774
+      },
+      {
+        "day": "Tue",
+        "count": 7362
+      },
+      {
+        "day": "Wed",
+        "count": 7579
+      },
+      {
+        "day": "Thu",
+        "count": 7107
+      },
+      {
+        "day": "Fri",
+        "count": 8336
+      },
+      {
+        "day": "Sat",
+        "count": 8528
+      },
+      {
+        "day": "Sun",
+        "count": 7292
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 0,
+        "count": 1186
+      },
+      {
+        "hour": 1,
+        "count": 199
+      },
+      {
+        "hour": 2,
+        "count": 99
+      },
+      {
+        "hour": 3,
+        "count": 18
+      },
+      {
+        "hour": 4,
+        "count": 20
+      },
+      {
+        "hour": 5,
+        "count": 57
+      },
+      {
+        "hour": 6,
+        "count": 239
+      },
+      {
+        "hour": 7,
+        "count": 525
+      },
+      {
+        "hour": 8,
+        "count": 1266
+      },
+      {
+        "hour": 9,
+        "count": 2624
+      },
+      {
+        "hour": 10,
+        "count": 3924
+      },
+      {
+        "hour": 11,
+        "count": 3109
+      },
+      {
+        "hour": 12,
+        "count": 3065
+      },
+      {
+        "hour": 13,
+        "count": 2331
+      },
+      {
+        "hour": 14,
+        "count": 2777
+      },
+      {
+        "hour": 15,
+        "count": 3000
+      },
+      {
+        "hour": 16,
+        "count": 2415
+      },
+      {
+        "hour": 17,
+        "count": 2669
+      },
+      {
+        "hour": 18,
+        "count": 3567
+      },
+      {
+        "hour": 19,
+        "count": 3957
+      },
+      {
+        "hour": 20,
+        "count": 3851
+      },
+      {
+        "hour": 21,
+        "count": 4468
+      },
+      {
+        "hour": 22,
+        "count": 4114
+      },
+      {
+        "hour": 23,
+        "count": 3498
+      }
+    ]
+  },
+  "topWords": [
+    {
+      "word": "dey",
+      "count": 1957
+    },
+    {
+      "word": "bro",
+      "count": 1432
+    },
+    {
+      "word": "boy",
+      "count": 1113
+    },
+    {
+      "word": "masa",
+      "count": 763
+    },
+    {
+      "word": "chale",
+      "count": 724
+    },
+    {
+      "word": "nigga",
+      "count": 689
+    },
+    {
+      "word": "naa",
+      "count": 585
+    },
+    {
+      "word": "boi",
+      "count": 559
+    },
+    {
+      "word": "fuck",
+      "count": 455
+    },
+    {
+      "word": "anaa",
+      "count": 432
+    },
+    {
+      "word": "sia",
+      "count": 429
+    },
+    {
+      "word": "michael",
+      "count": 429
+    },
+    {
+      "word": "girl",
+      "count": 421
+    },
+    {
+      "word": "wagyimi",
+      "count": 409
+    },
+    {
+      "word": "meat",
+      "count": 385
+    },
+    {
+      "word": "riding",
+      "count": 379
+    },
+    {
+      "word": "dao",
+      "count": 377
+    },
+    {
+      "word": "ooo",
+      "count": 360
+    },
+    {
+      "word": "charley",
+      "count": 345
+    },
+    {
+      "word": "shih",
+      "count": 326
+    },
+    {
+      "word": "saa",
+      "count": 316
+    },
+    {
+      "word": "wei",
+      "count": 316
+    },
+    {
+      "word": "paa",
+      "count": 297
+    },
+    {
+      "word": "money",
+      "count": 295
+    },
+    {
+      "word": "buy",
+      "count": 288
+    }
+  ],
+  "topEmojis": [
+    {
+      "emoji": "😂",
+      "count": 3652
+    },
+    {
+      "emoji": "🤣",
+      "count": 3128
+    },
+    {
+      "emoji": "🏳",
+      "count": 263
+    },
+    {
+      "emoji": "🌈",
+      "count": 262
+    },
+    {
+      "emoji": "😹",
+      "count": 259
+    },
+    {
+      "emoji": "🤧",
+      "count": 200
+    },
+    {
+      "emoji": "🔥",
+      "count": 181
+    },
+    {
+      "emoji": "😭",
+      "count": 148
+    },
+    {
+      "emoji": "👾",
+      "count": 126
+    },
+    {
+      "emoji": "💔",
+      "count": 61
+    },
+    {
+      "emoji": "😔",
+      "count": 52
+    },
+    {
+      "emoji": "🥲",
+      "count": 43
+    }
+  ],
+  "topDuos": [
+    {
+      "pair": [
+        "DAO of Meat Riding",
+        "aj"
+      ],
+      "interactions": 7550
+    },
+    {
+      "pair": [
+        "L🏳️‍🌈",
+        "aj"
+      ],
+      "interactions": 3500
+    },
+    {
+      "pair": [
+        "DAO of Meat Riding",
+        "L🏳️‍🌈"
+      ],
+      "interactions": 3373
+    },
+    {
+      "pair": [
+        "DAO of Meat Riding",
+        "Michael"
+      ],
+      "interactions": 2968
+    },
+    {
+      "pair": [
+        "DAO of Meat Riding",
+        "N4N4 NK3T14👾"
+      ],
+      "interactions": 2255
+    }
+  ],
+  "topMentions": [
+    {
+      "name": "Michael",
+      "count": 421
+    },
+    {
+      "name": "DAO of Meat Riding",
+      "count": 375
+    },
+    {
+      "name": "aj",
+      "count": 284
+    },
+    {
+      "name": "L🏳️‍🌈",
+      "count": 261
+    },
+    {
+      "name": "Ohms",
+      "count": 198
+    },
+    {
+      "name": "all",
+      "count": 165
+    },
+    {
+      "name": "N4N4 NK3T14👾",
+      "count": 126
+    },
+    {
+      "name": "Meta AI",
+      "count": 40
+    }
+  ]
+}
