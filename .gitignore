@@ -1,0 +1,18 @@
+# Ignore raw WhatsApp chat exports
+_chat.txt
+*.txt
+*.zip
+
+# Ignore exported WhatsApp media (if you exported with media)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.opus
+*.m4a
+
+# Ignore OS / editor clutter and dependencies (for later)
+.DS_Store
+Thumbs.db
+node_modules/
