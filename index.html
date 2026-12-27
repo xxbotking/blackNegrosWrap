@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>The Black Negros — Wrapped 2026</title>
+  <meta name="description" content="52,978 messages, a 190-day streak, 88 hours of silence, and zero chill. Unwrap The Black Negros 2026 WhatsApp Group Wrapped!" />
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Black Negros Wrapped 2026" />
+  <meta property="og:description" content="52,978 messages, 190-day streak, Night Owls, Strongest Threats & the #1 Yapper reveal." />
+  <meta property="og:site_name" content="The Black Negros Wrapped" />
+  <meta name="theme-color" content="#0D0A14" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <main class="stage" id="stage">
+    <!-- Multi-style transition overlays (wipe, shutter split, explosion burst + letter slam) -->
+    <div class="wipe" id="wipe" aria-hidden="true">
+      <div class="w-layer w1"></div>
+      <div class="w-layer w2"></div>
+      <div class="w-layer w3"></div>
+    </div>
+    <div class="shutter" id="shutter" aria-hidden="true">
+      <div class="sh-top"></div>
+      <div class="sh-bot"></div>
+    </div>
+    <div class="fx-burst" id="fxBurst" aria-hidden="true">
+      <div class="burst-ring"></div>
+      <div class="burst-star"></div>
+      <div class="burst-word" id="burstWord"></div>
+      <div class="burst-shards" id="burstShards"></div>
+    </div>
+    <div class="iris" id="iris" aria-hidden="true"><div class="iris-hole"></div></div>
+    <div class="glitch" id="glitch" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <div class="glitch-word" id="glitchWord"></div>
+    </div>
+
+    <!-- Patterned slide background -->
+    <div class="slide-bg rays" id="slideBg" aria-hidden="true"></div>
+    <div class="halftone" aria-hidden="true"></div>
+
+    <!-- Top skewed story progress bar -->
+    <header class="story-header">
+      <div class="progress-track" id="progressTrack" role="tablist" aria-label="Wrapped slides"></div>
+      <div class="header-meta">
+        <span class="brand-pill"><span>THE BLACK NEGROS • 2026</span></span>
+        <div class="header-right">
+          <span class="eq-bars playing" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="slide-counter" id="slideCounter">1 / 15</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slides Viewport (tap left edge = back, tap right edge = forward) -->
+    <section class="slides-viewport" id="slidesViewport" aria-live="polite">
+      <div class="loading-state" id="loadingState">
+        <p class="ol">LOADING 2026...</p>
+      </div>
+    </section>
+
+    <div class="tap-flash left" id="tapLeft" aria-hidden="true"></div>
+    <div class="tap-flash right" id="tapRight" aria-hidden="true"></div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

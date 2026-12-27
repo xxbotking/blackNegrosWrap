@@ -1,6 +1,6 @@
 {
   "groupName": "The Black Negros",
-  "generatedAt": "2026-12-26T22:57:06",
+  "generatedAt": "2026-12-27T00:58:49",
   "dateRange": {
     "start": "2026-01-01",
     "end": "2026-12-26",
@@ -12,7 +12,7 @@
     "totalWords": 151601,
     "totalMedia": 16310,
     "totalDeleted": 124,
-    "memberCount": 8,
+    "memberCount": 6,
     "avgMessagesPerDay": 147.2,
     "avgMessagesPerActiveDay": 157.7
   },
@@ -20,6 +20,15 @@
     "longest": 190,
     "start": "2026-01-01",
     "end": "2026-07-09"
+  },
+  "longestSilence": {
+    "seconds": 316740,
+    "hours": 88.0,
+    "days": 3.7,
+    "start": "2026-12-07T19:40",
+    "end": "2026-12-11T11:39",
+    "lastSender": "aj",
+    "brokenBy": "DAO of Meat Riding"
   },
   "busiestDay": {
     "date": "2026-05-08",
@@ -36,13 +45,39 @@
       "share": 32.4,
       "words": 42935,
       "avgWords": 3.8,
+      "maxMsgWords": 59,
       "media": 5939,
       "stickers": 0,
       "deleted": 36,
       "nightOwl": 470,
       "earlyBird": 773,
       "starters": 149,
-      "emojiCount": 1023,
+      "ignored": 119,
+      "ignoredRate": 0.7,
+      "advisorScore": 110,
+      "threatScore": 368,
+      "loveScore": 455,
+      "moneyScore": 225,
+      "laughsSent": 536,
+      "laughsCaused": 3020,
+      "questions": 574,
+      "avgReplySecs": 106,
+      "replyCount": 9142,
+      "signatureWords": [
+        {
+          "word": "norr",
+          "count": 164
+        },
+        {
+          "word": "saf",
+          "count": 147
+        },
+        {
+          "word": "dier",
+          "count": 118
+        }
+      ],
+      "emojiCount": 900,
       "topEmoji": "😂",
       "peakHour": 21
     },
@@ -52,13 +87,39 @@
       "share": 28.7,
       "words": 47335,
       "avgWords": 4.3,
+      "maxMsgWords": 125,
       "media": 4106,
       "stickers": 0,
       "deleted": 15,
       "nightOwl": 368,
       "earlyBird": 607,
       "starters": 43,
-      "emojiCount": 3657,
+      "ignored": 87,
+      "ignoredRate": 0.6,
+      "advisorScore": 605,
+      "threatScore": 294,
+      "loveScore": 335,
+      "moneyScore": 106,
+      "laughsSent": 1389,
+      "laughsCaused": 2202,
+      "questions": 1438,
+      "avgReplySecs": 85,
+      "replyCount": 8612,
+      "signatureWords": [
+        {
+          "word": "eih",
+          "count": 148
+        },
+        {
+          "word": "shih",
+          "count": 239
+        },
+        {
+          "word": "charley",
+          "count": 220
+        }
+      ],
+      "emojiCount": 3431,
       "topEmoji": "🤣",
       "peakHour": 19
     },
@@ -68,12 +129,38 @@
       "share": 14.2,
       "words": 23306,
       "avgWords": 4.3,
+      "maxMsgWords": 43,
       "media": 2092,
       "stickers": 0,
       "deleted": 18,
       "nightOwl": 285,
       "earlyBird": 236,
       "starters": 57,
+      "ignored": 98,
+      "ignoredRate": 1.3,
+      "advisorScore": 69,
+      "threatScore": 427,
+      "loveScore": 374,
+      "moneyScore": 75,
+      "laughsSent": 101,
+      "laughsCaused": 1679,
+      "questions": 72,
+      "avgReplySecs": 102,
+      "replyCount": 5414,
+      "signatureWords": [
+        {
+          "word": "ooo",
+          "count": 295
+        },
+        {
+          "word": "boi",
+          "count": 308
+        },
+        {
+          "word": "chale",
+          "count": 353
+        }
+      ],
       "emojiCount": 682,
       "topEmoji": "😂",
       "peakHour": 22
@@ -84,13 +171,39 @@
       "share": 9.6,
       "words": 13478,
       "avgWords": 4.1,
+      "maxMsgWords": 35,
       "media": 1731,
       "stickers": 0,
       "deleted": 13,
       "nightOwl": 236,
       "earlyBird": 170,
       "starters": 49,
-      "emojiCount": 279,
+      "ignored": 35,
+      "ignoredRate": 0.7,
+      "advisorScore": 112,
+      "threatScore": 294,
+      "loveScore": 100,
+      "moneyScore": 99,
+      "laughsSent": 97,
+      "laughsCaused": 843,
+      "questions": 126,
+      "avgReplySecs": 131,
+      "replyCount": 3599,
+      "signatureWords": [
+        {
+          "word": "negga",
+          "count": 73
+        },
+        {
+          "word": "boi",
+          "count": 208
+        },
+        {
+          "word": "don",
+          "count": 105
+        }
+      ],
+      "emojiCount": 213,
       "topEmoji": "😂",
       "peakHour": 21
     },
@@ -100,13 +213,39 @@
       "share": 8.3,
       "words": 15040,
       "avgWords": 4.4,
+      "maxMsgWords": 54,
       "media": 946,
       "stickers": 0,
       "deleted": 11,
       "nightOwl": 103,
       "earlyBird": 177,
       "starters": 23,
-      "emojiCount": 1509,
+      "ignored": 15,
+      "ignoredRate": 0.3,
+      "advisorScore": 115,
+      "threatScore": 146,
+      "loveScore": 127,
+      "moneyScore": 32,
+      "laughsSent": 631,
+      "laughsCaused": 1150,
+      "questions": 436,
+      "avgReplySecs": 101,
+      "replyCount": 3259,
+      "signatureWords": [
+        {
+          "word": "cmo",
+          "count": 74
+        },
+        {
+          "word": "lowk",
+          "count": 26
+        },
+        {
+          "word": "asem",
+          "count": 27
+        }
+      ],
+      "emojiCount": 1453,
       "topEmoji": "😂",
       "peakHour": 19
     },
@@ -116,13 +255,39 @@
       "share": 6.8,
       "words": 8294,
       "avgWords": 4.0,
+      "maxMsgWords": 26,
       "media": 1496,
       "stickers": 0,
       "deleted": 31,
       "nightOwl": 57,
       "earlyBird": 124,
       "starters": 40,
-      "emojiCount": 1709,
+      "ignored": 31,
+      "ignoredRate": 0.9,
+      "advisorScore": 27,
+      "threatScore": 57,
+      "loveScore": 75,
+      "moneyScore": 12,
+      "laughsSent": 761,
+      "laughsCaused": 554,
+      "questions": 29,
+      "avgReplySecs": 122,
+      "replyCount": 2797,
+      "signatureWords": [
+        {
+          "word": "hrrr",
+          "count": 61
+        },
+        {
+          "word": "eei",
+          "count": 37
+        },
+        {
+          "word": "hrr",
+          "count": 27
+        }
+      ],
+      "emojiCount": 1655,
       "topEmoji": "😂",
       "peakHour": 21
     },
@@ -132,12 +297,34 @@
       "share": 0.1,
       "words": 1173,
       "avgWords": 31.7,
+      "maxMsgWords": 108,
       "media": 0,
       "stickers": 0,
       "deleted": 0,
       "nightOwl": 3,
       "earlyBird": 0,
       "starters": 0,
+      "ignored": 0,
+      "ignoredRate": 0.0,
+      "advisorScore": 22,
+      "threatScore": 1,
+      "loveScore": 0,
+      "moneyScore": 1,
+      "laughsSent": 6,
+      "laughsCaused": 8,
+      "questions": 35,
+      "avgReplySecs": 2,
+      "replyCount": 36,
+      "signatureWords": [
+        {
+          "word": "else",
+          "count": 12
+        },
+        {
+          "word": "help",
+          "count": 19
+        }
+      ],
       "emojiCount": 71,
       "topEmoji": "😊",
       "peakHour": 12
@@ -148,65 +335,107 @@
       "share": 0.0,
       "words": 40,
       "avgWords": 20.0,
+      "maxMsgWords": 26,
       "media": 0,
       "stickers": 0,
       "deleted": 0,
       "nightOwl": 0,
       "earlyBird": 0,
       "starters": 0,
+      "ignored": 0,
+      "ignoredRate": 0.0,
+      "advisorScore": 1,
+      "threatScore": 0,
+      "loveScore": 0,
+      "moneyScore": 0,
+      "laughsSent": 0,
+      "laughsCaused": 0,
+      "questions": 2,
+      "avgReplySecs": 0,
+      "replyCount": 1,
+      "signatureWords": [],
       "emojiCount": 0,
       "topEmoji": null,
       "peakHour": 10
     }
   ],
-  "awards": [
+  "topics": [
     {
-      "title": "The Yap Champion",
-      "emoji": "🏆",
-      "winner": "DAO of Meat Riding",
-      "stat": "17,142 messages (32.4% of the whole group)"
+      "name": "Money & Hustle",
+      "emoji": "💸",
+      "messages": 1314,
+      "topWords": [
+        "buy",
+        "money",
+        "send",
+        "cedis"
+      ]
     },
     {
-      "title": "The Novelist",
-      "emoji": "📖",
-      "winner": "Meta AI",
-      "stat": "31.7 words per message on average"
+      "name": "Love & Girls",
+      "emoji": "💘",
+      "messages": 1073,
+      "topWords": [
+        "girl",
+        "girls",
+        "fine",
+        "love"
+      ]
     },
     {
-      "title": "Certified Night Owl",
-      "emoji": "🦉",
-      "winner": "DAO of Meat Riding",
-      "stat": "470 messages sent between midnight & 5 AM"
+      "name": "Food & Hangouts",
+      "emoji": "🍔",
+      "messages": 868,
+      "topWords": [
+        "meat",
+        "food",
+        "eat",
+        "chop"
+      ]
     },
     {
-      "title": "The Media Plug",
-      "emoji": "🎬",
-      "winner": "DAO of Meat Riding",
-      "stat": "5,939 photos, videos & stickers dropped"
+      "name": "School, Work & Future",
+      "emoji": "🎓",
+      "messages": 684,
+      "topWords": [
+        "school",
+        "class",
+        "boss",
+        "work"
+      ]
     },
     {
-      "title": "Conversation Reviver",
-      "emoji": "⚡",
-      "winner": "DAO of Meat Riding",
-      "stat": "Revived dead chat 149 times after 6+ hrs of silence"
+      "name": "Anime, Gaming & Pop Culture",
+      "emoji": "🎮",
+      "messages": 523,
+      "topWords": [
+        "watch",
+        "play",
+        "tiktok",
+        "watching"
+      ]
     },
     {
-      "title": "Fastest Delete Finger",
-      "emoji": "🗑️",
-      "winner": "DAO of Meat Riding",
-      "stat": "36 deleted messages (what were you hiding?)"
+      "name": "Football & Sports",
+      "emoji": "⚽",
+      "messages": 457,
+      "topWords": [
+        "game",
+        "lost",
+        "ball",
+        "team"
+      ]
     },
     {
-      "title": "Emoji Merchant",
-      "emoji": "🤣",
-      "winner": "aj",
-      "stat": "3,657 emojis sent (fav: 🤣)"
-    },
-    {
-      "title": "The Ghost / Lurker",
-      "emoji": "👻",
-      "winner": "Unknown",
-      "stat": "Only 2 messages—watching from the shadows"
+      "name": "Gym & Grind",
+      "emoji": "🏋️",
+      "messages": 285,
+      "topWords": [
+        "fit",
+        "gym",
+        "run",
+        "cut"
+      ]
     }
   ],
   "timeline": {
@@ -501,14 +730,6 @@
       "count": 3128
     },
     {
-      "emoji": "🏳",
-      "count": 263
-    },
-    {
-      "emoji": "🌈",
-      "count": 262
-    },
-    {
       "emoji": "😹",
       "count": 259
     },
@@ -539,6 +760,14 @@
     {
       "emoji": "🥲",
       "count": 43
+    },
+    {
+      "emoji": "😪",
+      "count": 43
+    },
+    {
+      "emoji": "🤦",
+      "count": 29
     }
   ],
   "topDuos": [
@@ -611,5 +840,450 @@
       "name": "Meta AI",
       "count": 40
     }
-  ]
+  ],
+  "girls": [
+    {
+      "name": "Sabrina",
+      "mentions": 163,
+      "topFan": "DAO of Meat Riding",
+      "topFanCount": 81
+    },
+    {
+      "name": "Akosua",
+      "mentions": 57,
+      "topFan": "DAO of Meat Riding",
+      "topFanCount": 20
+    },
+    {
+      "name": "Abi",
+      "mentions": 54,
+      "topFan": "aj",
+      "topFanCount": 28
+    },
+    {
+      "name": "Afia",
+      "mentions": 31,
+      "topFan": "DAO of Meat Riding",
+      "topFanCount": 13
+    },
+    {
+      "name": "Dufie",
+      "mentions": 28,
+      "topFan": "DAO of Meat Riding",
+      "topFanCount": 11
+    },
+    {
+      "name": "Ruby",
+      "mentions": 24,
+      "topFan": "DAO of Meat Riding",
+      "topFanCount": 10
+    }
+  ],
+  "funniest": [
+    {
+      "sender": "DAO of Meat Riding",
+      "text": "Baseline is we ain't talking about anyone not here anymore",
+      "date": "2026-04-11",
+      "laughs": 6
+    },
+    {
+      "sender": "DAO of Meat Riding",
+      "text": "Masa stop bringing exceptions",
+      "date": "2026-04-11",
+      "laughs": 5
+    },
+    {
+      "sender": "L🏳️‍🌈",
+      "text": "Im serious na Gyae gyimii no",
+      "date": "2026-04-27",
+      "laughs": 5
+    },
+    {
+      "sender": "L🏳️‍🌈",
+      "text": "I dated her ooo",
+      "date": "2026-05-31",
+      "laughs": 5
+    },
+    {
+      "sender": "N4N4 NK3T14👾",
+      "text": "Boys no di  gerrs no gidigidi",
+      "date": "2026-03-22",
+      "laughs": 4
+    },
+    {
+      "sender": "N4N4 NK3T14👾",
+      "text": "To ho out a bit",
+      "date": "2026-03-23",
+      "laughs": 4
+    }
+  ],
+  "shame": [
+    {
+      "sender": "L🏳️‍🌈",
+      "text": "I dated her ooo",
+      "date": "2026-05-31",
+      "laughs": 5
+    },
+    {
+      "sender": "DAO of Meat Riding",
+      "text": "Or the shirtless ones",
+      "date": "2026-01-16",
+      "laughs": 4
+    },
+    {
+      "sender": "DAO of Meat Riding",
+      "text": "Boy she love you",
+      "date": "2026-04-10",
+      "laughs": 4
+    },
+    {
+      "sender": "Michael",
+      "text": "It’s my room fuck off",
+      "date": "2026-04-26",
+      "laughs": 4
+    },
+    {
+      "sender": "aj",
+      "text": "How can it be sɛ I fvck a girl and all her generational curses fall on me?",
+      "date": "2026-05-29",
+      "laughs": 4
+    },
+    {
+      "sender": "aj",
+      "text": "Akoa yɛ kwasia\nMe sef I'm scared o",
+      "date": "2026-01-02",
+      "laughs": 3
+    }
+  ],
+  "loverQuotes": [
+    {
+      "sender": "L🏳️‍🌈",
+      "text": "I dated her ooo",
+      "date": "2026-05-31",
+      "laughs": 5
+    },
+    {
+      "sender": "L🏳️‍🌈",
+      "text": "She just chat him say she Dey moe\nBut he doesn’t know she Dey plus me",
+      "date": "2026-04-06",
+      "laughs": 2
+    },
+    {
+      "sender": "L🏳️‍🌈",
+      "text": "@Ohms waka akyire\nThe girl biz me say she Dey come\nToday we will go to the inner room",
+      "date": "2026-03-08",
+      "laughs": 1
+    }
+  ],
+  "castQuotes": {
+    "DAO of Meat Riding": [
+      {
+        "sender": "DAO of Meat Riding",
+        "text": "Baseline is we ain't talking about anyone not here anymore",
+        "date": "2026-04-11",
+        "laughs": 6
+      },
+      {
+        "sender": "DAO of Meat Riding",
+        "text": "Masa stop bringing exceptions",
+        "date": "2026-04-11",
+        "laughs": 5
+      },
+      {
+        "sender": "DAO of Meat Riding",
+        "text": "Y'all know the most dangerous opponent is one's who's capabilities you don't know right",
+        "date": "2026-04-24",
+        "laughs": 4
+      }
+    ],
+    "aj": [
+      {
+        "sender": "aj",
+        "text": "Hwɛɛɛ ebe 3.6 for tech here o",
+        "date": "2026-04-15",
+        "laughs": 4
+      },
+      {
+        "sender": "aj",
+        "text": "How can it be sɛ I fvck a girl and all her generational curses fall on me?",
+        "date": "2026-05-29",
+        "laughs": 4
+      },
+      {
+        "sender": "aj",
+        "text": "Ɔse did I answer?😂",
+        "date": "2026-04-10",
+        "laughs": 4
+      }
+    ],
+    "L🏳️‍🌈": [
+      {
+        "sender": "L🏳️‍🌈",
+        "text": "Im serious na Gyae gyimii no",
+        "date": "2026-04-27",
+        "laughs": 5
+      },
+      {
+        "sender": "L🏳️‍🌈",
+        "text": "I dated her ooo",
+        "date": "2026-05-31",
+        "laughs": 5
+      },
+      {
+        "sender": "L🏳️‍🌈",
+        "text": "I was feeling like MERLINNNN",
+        "date": "2026-05-10",
+        "laughs": 4
+      }
+    ],
+    "Michael": [
+      {
+        "sender": "Michael",
+        "text": "U should have just sent the money to the scammer who hacked me 2 days ago",
+        "date": "2026-05-02",
+        "laughs": 4
+      },
+      {
+        "sender": "Michael",
+        "text": "How did @aj get this info thou",
+        "date": "2026-05-04",
+        "laughs": 4
+      },
+      {
+        "sender": "Michael",
+        "text": "It’s my room fuck off",
+        "date": "2026-04-26",
+        "laughs": 4
+      }
+    ],
+    "N4N4 NK3T14👾": [
+      {
+        "sender": "N4N4 NK3T14👾",
+        "text": "Boys no di  gerrs no gidigidi",
+        "date": "2026-03-22",
+        "laughs": 4
+      },
+      {
+        "sender": "N4N4 NK3T14👾",
+        "text": "Akoa life asei🤣🤣🤣🤣🤣🤣🫵🏽@L🏳️‍🌈 take their money back to them masa",
+        "date": "2026-04-17",
+        "laughs": 4
+      },
+      {
+        "sender": "N4N4 NK3T14👾",
+        "text": "To ho out a bit",
+        "date": "2026-03-23",
+        "laughs": 4
+      }
+    ],
+    "Ohms": [
+      {
+        "sender": "Ohms",
+        "text": "Boiiiiii eno dey make  sense oo😭😭",
+        "date": "2026-04-10",
+        "laughs": 4
+      },
+      {
+        "sender": "Ohms",
+        "text": "Bro if it were to you bro😂😂",
+        "date": "2026-04-10",
+        "laughs": 4
+      },
+      {
+        "sender": "Ohms",
+        "text": "Make she clear am masa😭😂",
+        "date": "2026-04-10",
+        "laughs": 4
+      }
+    ]
+  },
+  "gayBanter": {
+    "accusers": [
+      {
+        "name": "DAO of Meat Riding",
+        "count": 52
+      },
+      {
+        "name": "aj",
+        "count": 44
+      },
+      {
+        "name": "Michael",
+        "count": 24
+      },
+      {
+        "name": "N4N4 NK3T14👾",
+        "count": 20
+      },
+      {
+        "name": "L🏳️‍🌈",
+        "count": 16
+      },
+      {
+        "name": "Ohms",
+        "count": 3
+      }
+    ],
+    "targets": [
+      {
+        "name": "aj",
+        "count": 25
+      },
+      {
+        "name": "DAO of Meat Riding",
+        "count": 20
+      },
+      {
+        "name": "L🏳️‍🌈",
+        "count": 17
+      },
+      {
+        "name": "Michael",
+        "count": 15
+      },
+      {
+        "name": "Ohms",
+        "count": 9
+      },
+      {
+        "name": "N4N4 NK3T14👾",
+        "count": 5
+      }
+    ],
+    "receipts": [
+      {
+        "sender": "aj",
+        "text": "You really think I'd say something like that?🤣",
+        "date": "2026-01-22",
+        "replySender": "N4N4 NK3T14👾",
+        "replyText": "“I sm gay” this shi even smells like gasty😂😂"
+      },
+      {
+        "sender": "aj",
+        "text": "Like it even feels forced\nTaking gasps of air mid sentence",
+        "date": "2026-03-02",
+        "replySender": "N4N4 NK3T14👾",
+        "replyText": "Gay asf"
+      },
+      {
+        "sender": "aj",
+        "text": "You really wanna start this?",
+        "date": "2026-04-20",
+        "replySender": "DAO of Meat Riding",
+        "replyText": "Don't get excited gay boy"
+      }
+    ]
+  },
+  "moneyDrama": {
+    "beggars": [
+      {
+        "name": "DAO of Meat Riding",
+        "count": 27,
+        "quote": {
+          "sender": "DAO of Meat Riding",
+          "text": "Sell am then send me 500 bar",
+          "date": "2026-01-01"
+        }
+      },
+      {
+        "name": "L🏳️‍🌈",
+        "count": 18,
+        "quote": {
+          "sender": "L🏳️‍🌈",
+          "text": "Boi come and buy me water",
+          "date": "2026-01-21"
+        }
+      },
+      {
+        "name": "Michael",
+        "count": 9,
+        "quote": {
+          "sender": "Michael",
+          "text": "Who go lend me 500 bar",
+          "date": "2026-05-06"
+        }
+      },
+      {
+        "name": "aj",
+        "count": 6,
+        "quote": {
+          "sender": "aj",
+          "text": "Charley send me 10cedis airtime and see how God will bless you @DAO of Meat Riding\n@N4N4 NK3T14👾\n@Ohms\n@L🏳️‍🌈",
+          "date": "2026-01-01"
+        }
+      },
+      {
+        "name": "N4N4 NK3T14👾",
+        "count": 1,
+        "quote": {
+          "sender": "N4N4 NK3T14👾",
+          "text": "Bosome biaa membr3 mo 20 cedis na adwuma ben na mey3?",
+          "date": "2026-12-17"
+        }
+      }
+    ],
+    "owners": [
+      {
+        "owner": "Michael",
+        "owned": "L🏳️‍🌈",
+        "count": 3,
+        "quote": {
+          "sender": "Michael",
+          "text": "I get free healthcare for life from you",
+          "date": "2026-02-18"
+        },
+        "quotes": [
+          {
+            "sender": "Michael",
+            "text": "I get free healthcare for life from you",
+            "date": "2026-02-18"
+          },
+          {
+            "sender": "Michael",
+            "text": "How is my slave doing",
+            "date": "2026-04-17"
+          },
+          {
+            "sender": "Michael",
+            "text": "Learning hard for massa er",
+            "date": "2026-04-17"
+          }
+        ]
+      },
+      {
+        "owner": "aj",
+        "owned": "DAO of Meat Riding",
+        "count": 1,
+        "quote": {
+          "sender": "aj",
+          "text": "I own you",
+          "date": "2026-02-09"
+        },
+        "quotes": [
+          {
+            "sender": "aj",
+            "text": "I own you",
+            "date": "2026-02-09"
+          }
+        ]
+      },
+      {
+        "owner": "Ohms",
+        "owned": "L🏳️‍🌈",
+        "count": 1,
+        "quote": {
+          "sender": "Ohms",
+          "text": "He sent you money and you bought a perfume",
+          "date": "2026-09-22"
+        },
+        "quotes": [
+          {
+            "sender": "Ohms",
+            "text": "He sent you money and you bought a perfume",
+            "date": "2026-09-22"
+          }
+        ]
+      }
+    ]
+  }
 }
