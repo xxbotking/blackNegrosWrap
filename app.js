@@ -285,6 +285,24 @@ class HipBeatEngine {
     src.stop(t + 0.22);
   }
 
+  sfxWhoop() {
+    this.init();
+    const t = this.ctx.currentTime;
+    // Rising hype siren/whoop sweep + punchy sub drop
+    const osc = this.ctx.createOscillator();
+    const g = this.ctx.createGain();
+    osc.type = "triangle";
+    osc.frequency.setValueAtTime(170, t);
+    osc.frequency.exponentialRampToValueAtTime(980, t + 0.34);
+    osc.frequency.exponentialRampToValueAtTime(260, t + 0.44);
+    g.gain.setValueAtTime(0.01, t);
+    g.gain.linearRampToValueAtTime(0.32, t + 0.14);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.46);
+    osc.connect(g).connect(this.master);
+    osc.start(t);
+    osc.stop(t + 0.48);
+  }
+
   sfxFanfare() {
     if (!this.ctx) this.init();
     const t = this.ctx.currentTime;
@@ -881,7 +899,7 @@ function buildSlides(data) {
           <strong>${fmt(ov.totalMessages)} messages</strong> • ${humans.length} legends • Zero chill<br/>
           <small style="color:#54506A;">${fmtDate(data.dateRange.start)} – ${fmtDate(data.dateRange.end)}</small>
         </div>
-        <button class="cta-btn pop" style="--d:5" id="startWrapBtn"><span>TAP TO START, SOUND ON →</span></button>
+        <button class="cta-btn pop" style="--d:5" id="startWrapBtn"><span>LET'S UNWRAP 2026 →</span></button>
       </div>`,
 
     cast: () => {
@@ -1533,6 +1551,44 @@ viewport.addEventListener("touchend", (e) => {
   if (Math.abs(dx) > 48) goToSlide(currentSlide + (dx < 0 ? 1 : -1));
 }, { passive: true });
 
+function playOpeningWhoop() {
+  const splash = document.getElementById("introSplash");
+  const playBtn = document.getElementById("introPlayBtn");
+  const whoopWord = document.getElementById("whoopWord");
+  if (!splash || !playBtn) return;
+
+  playBtn.addEventListener("click", () => {
+    splash.classList.add("whooping");
+    // Start sound & Amapiano beat right from the whooping animation!
+    beat.sfxWhoop();
+    beat.start();
+    triggerShake();
+
+    const seq = ["WHOOP!!", "THE BLACK", "NEGROS", "2026!!"];
+    seq.forEach((word, i) => {
+      setTimeout(() => {
+        whoopWord.textContent = word;
+        whoopWord.style.animation = "none";
+        void whoopWord.offsetWidth;
+        whoopWord.style.animation = "";
+        if (i === seq.length - 1) {
+          beat.sfxBoom();
+          triggerShake();
+          fireConfetti(window.innerWidth / 2, window.innerHeight / 2, 130);
+        } else if (i > 0) {
+          beat.sfxWhoop();
+        }
+      }, i * 380);
+    });
+
+    setTimeout(() => {
+      splash.classList.add("done");
+      renderSlide();
+      setTimeout(() => splash.remove(), 420);
+    }, seq.length * 380 + 260);
+  });
+}
+
 async function init() {
   try {
     const res = await fetch("data/stats.json", { cache: "no-store" });
@@ -1540,6 +1596,7 @@ async function init() {
     stats = await res.json();
     slides = buildSlides(stats);
     renderSlide();
+    playOpeningWhoop();
   } catch (err) {
     viewport.innerHTML = `
       <div class="slide light-bg cover-slide">

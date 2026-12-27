@@ -22,6 +22,27 @@
   <canvas id="confettiCanvas" aria-hidden="true"></canvas>
 
   <main class="stage" id="stage">
+    <!-- Opening Whoop / Warp-In Intro Overlay -->
+    <div class="intro-splash" id="introSplash">
+      <div class="intro-rings" aria-hidden="true">
+        <span class="ir r1"></span>
+        <span class="ir r2"></span>
+        <span class="ir r3"></span>
+      </div>
+      <div class="intro-rays" aria-hidden="true"></div>
+      <div class="intro-gate" id="introGate">
+        <span class="kick red"><span>🔊 SOUND ON</span></span>
+        <button class="intro-play-btn" id="introPlayBtn" aria-label="Start 2026 Wrapped">
+          <span class="play-tri">▶</span>
+          <span class="play-txt">START 2026 WRAP</span>
+        </button>
+        <p class="intro-note">Tap to drop the beat & launch!</p>
+      </div>
+      <div class="intro-whoop" id="introWhoop" aria-hidden="true">
+        <div class="whoop-word" id="whoopWord">READY?</div>
+      </div>
+    </div>
+
     <!-- Multi-style transition overlays (wipe, shutter split, explosion burst + letter slam) -->
     <div class="wipe" id="wipe" aria-hidden="true">
       <div class="w-layer w1"></div>
